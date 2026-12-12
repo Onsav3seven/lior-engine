@@ -1,0 +1,6 @@
+build*/
+*.exe
+*.log
+editor_settings.json
+imgui.ini
+.env*
