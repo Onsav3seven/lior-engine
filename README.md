@@ -31,4 +31,4 @@ Optional AI scene generation is a separate feature requiring an explicitly confi
 See [architecture](docs/ARCHITECTURE.md), [third-party notices](THIRD_PARTY_NOTICES.md) and the tests. No license is granted for the author's code unless separately agreed; third-party components retain their own licenses.
 
 ## Short preview
-[Watch the editor preview](media/lior-editor-preview.mp4?raw=true). This short presentation uses an actual editor screenshot; it is not a gameplay recording.
+[Watch the editor preview](media/lior-editor-preview.mp4?raw=true). A 37-second cut from an actual screen recording: entity creation and inspection, followed by in-editor play mode and movement. English identification caption; original Portuguese UI. Audio is omitted.
